@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.whl
+.installed.cfg
+MANIFEST
+venv/
+env/
+ENV/
+.venv/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables (NEVER commit these)
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+!.env.example
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# FastAPI / Uvicorn
+*.log
+
+# Node.js / Frontend
+node_modules/
+dist/
+.cache/
+.parcel-cache/
+.vite/
+frontend/dist/
+frontend/.cache/
+
+# TypeScript build output
+*.tsbuildinfo
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Coverage / Testing
+htmlcov/
+.coverage
+.pytest_cache/
+coverage.xml
+*.cover
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
